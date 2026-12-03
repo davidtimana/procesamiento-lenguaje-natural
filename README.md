@@ -6,7 +6,7 @@ Este repositorio contiene ejercicios, proyectos y materiales de estudio relacion
 
 - **Ejercicios prácticos de NLP** organizados por semanas
 - **Proyectos de análisis de texto** con implementaciones completas
-- **Material bibliográfico** y recursos de estudio
+- **Referencias bibliográficas** (los libros no se incluyen por derechos de autor)
 - **Notebooks de Jupyter** con análisis detallados
 - **Implementaciones de algoritmos** de procesamiento de lenguaje natural
 
@@ -22,20 +22,9 @@ Este repositorio contiene ejercicios, proyectos y materiales de estudio relacion
 ## Estructura del Proyecto
 
 ```
-├── libros/                          # Material bibliográfico y PDFs de referencia
-│   ├── Análisis_del_Estado_Actual_de_.pdf
-│   ├── Casos de análisis X3.pdf
-│   ├── Hands-On_Natural_Language_Processing_with_Python_A....pdf
-│   ├── La librería spaCy.pdf
-│   ├── Natural_Language_Processing_and_Computational_Ling....pdf
-│   ├── Natural_Language_Processing_with_TensorFlow_Teach_....pdf
-│   ├── jegiraldo,+1701-6356-1-PB.pdf
-│   └── neoins2014monografian2.pdf
 ├── semana2/                        # Contenido de las semanas 1 y 2
 │   ├── Estructura_NPL_SEMANA_1_Y_2.ipynb
-│   ├── Respuestas_Foro_NLP.md
-│   ├── Semana 1 – Estructura del lenguaje natural.pdf
-│   └── Semana 2 – Procesamiento léxico y morfológico.pdf
+│   └── Respuestas_Foro_NLP.md
 ├── semana3/                        # Contenido de la semana 3
 │   ├── actividad_semana3.md
 │   ├── conclusiones.md
